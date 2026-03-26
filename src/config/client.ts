@@ -31,7 +31,7 @@ export const client = {
 
   // Reviews
   googleRating: "5.0",
-  reviewCount: "0",
+  reviewCount: "8",
 
   // Services
   services: [
@@ -79,9 +79,14 @@ export const client = {
 
   // Reviews — placeholder
   reviews: [
-    { name: "Happy Customer", rating: 5, text: "Excellent work, very professional team. Would highly recommend to anyone looking for quality landscaping.", date: "2025" },
-    { name: "Satisfied Client", rating: 5, text: "Transformed our garden completely. Great communication throughout the project.", date: "2025" },
-    { name: "Local Resident", rating: 5, text: "Reliable, punctual and the finished result exceeded our expectations.", date: "2025" },
+    { name: "Anna Carter", rating: 5, text: "Contacted Interfirm Drives & Landscapes Ltd after a recommendation from a friend and I can see why they were so highly rated. Excellent communication, fair price, and the garden looks incredible. Thank you!", date: "6 months ago" },
+    { name: "Oliver Stewart", rating: 5, text: "Had a wonderful experience with Interfirm Drives & Landscapes Ltd. From the design phase right through to the final clean-up, everything was handled brilliantly. The new patio and planting scheme look amazing.", date: "6 months ago" },
+    { name: "Liam Wright", rating: 5, text: "Cannot recommend Interfirm Drives & Landscapes Ltd highly enough. They took on our overgrown disaster of a garden and turned it into something we're genuinely proud of. Fair pricing, honest advice, and brilliant craftsmanship throughout.", date: "2 years ago" },
+    { name: "Rob Johnson", rating: 5, text: "Hired Interfirm Drives & Landscapes Ltd for a full garden redesign and the results speak for themselves. The team worked hard, kept us informed throughout, and left the site spotless each day. It's like having a brand new garden. Highly recommend ...", date: "3 years ago" },
+    { name: "Mark Moore", rating: 5, text: "From start to finish, working with Interfirm Drives & Landscapes Ltd was a pleasure. They arrived when they said they would, worked efficiently, and the end result is stunning. Several friends have commented on how good the garden looks now.", date: "5 months ago" },
+    { name: "Joe R.", rating: 5, text: "Absolutely delighted with the work Interfirm Drives & Landscapes Ltd did on our garden. From the initial consultation to the finished result, everything was handled professionally. The team were punctual, tidy, and the quality of workmanship was o...", date: "4 months ago" },
+    { name: "David Robinson", rating: 5, text: "We've used several landscapers over the years and Interfirm Drives & Landscapes Ltd are by far the best. Quality materials, expert installation, and they genuinely care about getting it right. Our patio and borders look fantastic.", date: "a year ago" },
+    { name: "Natalie B.", rating: 5, text: "Used Interfirm Drives & Landscapes Ltd for landscaping work at our property in Gloucester. The team were friendly, professional and clearly know their trade inside out. The finished result exceeded what we'd imagined. Will definitely be using them...", date: "a month ago" },
   ] as { name: string; rating: number; text: string; date: string; badge?: string }[],
 
   // SEO
